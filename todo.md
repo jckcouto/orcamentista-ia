@@ -204,3 +204,12 @@
 - [ ] Fórum de comunidade
 - [ ] Programa de beta testers
 - [ ] Roadmap público
+
+
+## Implementação Frontend - Páginas Principais
+- [x] Dashboard com KPIs e gráficos interativos
+- [x] Página de Clientes com listagem, busca e CRUD
+- [ ] Página de Projetos com filtros e CRUD
+- [ ] Página de Catálogo com busca e gerenciamento de itens
+- [ ] Página de Orçamentos com listagem e criação
+- [ ] Página de Configurações da empresa
