@@ -213,3 +213,8 @@
 - [ ] Página de Catálogo com busca e gerenciamento de itens
 - [ ] Página de Orçamentos com listagem e criação
 - [ ] Página de Configurações da empresa
+
+## Próximos 3 Passos - Implementação Sequencial
+- [x] Passo 1: Página de Projetos com CRUD, filtros e badges de status
+- [x] Passo 2: Página de Catálogo com busca, categorias e import/export CSV
+- [x] Passo 3: Editor de Orçamentos com seleção de itens e cálculos automáticos
